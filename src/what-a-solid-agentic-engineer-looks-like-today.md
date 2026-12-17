@@ -68,3 +68,5 @@ Here's the finding that should actually change how you think about this. Across 
 2. **Leave something behind**: Mentioning a useful trick in a chat message is not the same as leaving a file that someone else now opens without you. The single clearest signal of a solid agentic engineer in the entire round wasn't the most technically impressive project in the batch but it was a recurring, team-adopted ritual, with a visible feedback loop between what the team learned and what the shared tooling then did differently, that a manager flagged _unprompted_ as something worth scaling to the rest of the org. Not "I told people about this." People now do this because of that one engineer, and that engineer doesn't have to be in the room for it to keep happening.
 
 That's the actual definition worth adopting. A solid agentic engineer isn't the person who gets the most out of AI. It's the person who makes everyone around them better at getting more out of it too.
+
+![What a solid agentic engineer looks like today illustration](/img/agentic-engineer.png)
