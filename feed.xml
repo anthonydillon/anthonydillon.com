@@ -4,7 +4,7 @@
   <subtitle>I love to learn and teach others, I&#39;m always looking for new ways to improve myself. I&#39;m a big fan of the leanweb community.</subtitle>
   <link href="https://anthonydillon.com/feed.xml" rel="self"/>
   <link href="https://anthonydillon.com/"/>
-  <updated>2026-12-03T12:06:43Z</updated>
+  <updated>2026-12-17T13:39:29Z</updated>
   <id>https://anthonydillon.com/</id>
   <author>
     <name>Anthony Dillon</name>
@@ -14,7 +14,7 @@
   <entry>
     <title>AI engineering and the art of intellectual iteration</title>
     <link href="https://anthonydillon.com/ai-engineering-and-the-art-of-intellectual-iteration/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/ai-engineering-and-the-art-of-intellectual-iteration/</id>
     <content type="html">&lt;p&gt;I have seen a fundamental issue with the use of specifications and AI, particularly in how we use them in software engineering.&lt;/p&gt;
 &lt;p&gt;In design, practices like the &amp;quot;Crazy Eights&amp;quot; grid forced creators to sketch eight variations of a concept before deciding on a direction to ensure alternative paths were thoroughly explored rather than settling on the first idea.&lt;/p&gt;
@@ -31,7 +31,7 @@
   <entry>
     <title>Ant FM</title>
     <link href="https://anthonydillon.com/ant-fm/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/ant-fm/</id>
     <content type="html">&lt;p&gt;The idea for Ant.FM came from me switching from listening to music on the free Spotify (with ads) to listening to music on Youtube. Youtube provides most music ad free, but requires me to re-visit the web page to select the next track.&lt;/p&gt;
 &lt;p&gt;I wanted to build a site that can queue up youtube video’s and play them one after another. Whether it is the full album, top tracks from an artist or a playlist the user has created.&lt;/p&gt;
@@ -41,7 +41,7 @@
   <entry>
     <title>Fostering a culture of gratitude</title>
     <link href="https://anthonydillon.com/fostering-a-culture-of-gratitude/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/fostering-a-culture-of-gratitude/</id>
     <content type="html">&lt;p&gt;Over the past two decades, there has been growing evidence that gratitude is not only good for team morale but has positive benefits mentally and physically for the person delivering the subjective self-assessment.&lt;/p&gt;
 &lt;p&gt;Saying “thank you” reminds us that we would not be where we are without the effort of others. People tend to focus on the barriers they face, but by fostering a cognitively aware team they will also be mindful of the the benefits they receive. This ultimately results in greater feeling of positive emotions such as happiness and optimism. I think we can all agree that a happy team is more productive across the board, especially in creative jobs.&lt;/p&gt;
@@ -70,7 +70,7 @@
   <entry>
     <title>Handling “class” attribute in Beautifulsoup</title>
     <link href="https://anthonydillon.com/handling-class-attribute-in-beautifulsoup/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/handling-class-attribute-in-beautifulsoup/</id>
     <content type="html">&lt;p&gt;Using the docs it can be difficult to spot the syntax to find an element with a class. Here is how you refine your search to the elements with my-image class.&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;img = soup.findAll(&amp;quot;img&amp;quot;, { &amp;quot;class&amp;quot; : &amp;quot;my-image&amp;quot; })
@@ -85,7 +85,7 @@
   <entry>
     <title>Leading distributed teams</title>
     <link href="https://anthonydillon.com/leading-distributed-teams/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/leading-distributed-teams/</id>
     <content type="html">&lt;p&gt;Hi my name is &lt;strong&gt;Ant&lt;/strong&gt; and I have work at Canonical the company behind Ubuntu for over 10 years now. All of which I worked in the office. For the last 7 years I have been a manager of a mix of in office-based and remote team members.&lt;/p&gt;
 &lt;h2&gt;Unexpected challenge over the last 12 months&lt;/h2&gt;
@@ -138,7 +138,7 @@
   <entry>
     <title>Principle of estimating tasks</title>
     <link href="https://anthonydillon.com/principle-of-estimating-tasks/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/principle-of-estimating-tasks/</id>
     <content type="html">&lt;p&gt;Once a specification of a new feature has been designed and agreed. This work needs to be broken down into small pieces. A practise I describe in &lt;a href=&quot;https://anthonydillon.com/writing-specification-documents&quot;&gt;my post about specification documents&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Once the tasks are broken down and listed is time to estimate these tasks. The temptation here is to estimate by time. For example, this should take me two days. Therefore, two points? Or it might take a week, is that 1 week point or 5?&lt;/p&gt;
@@ -168,7 +168,7 @@
   <entry>
     <title>Quick thanks</title>
     <link href="https://anthonydillon.com/quick-thanks/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/quick-thanks/</id>
     <content type="html">&lt;p&gt;Modern appreciation systems in workplaces normally involve an application for someone including written justification. This reduces the chance of someone being appreciated when it becomes time to submit the form.&lt;/p&gt;
 &lt;h2&gt;If the appreciation is rejected?&lt;/h2&gt;
@@ -186,7 +186,7 @@
   <entry>
     <title>Red Bull - Tech to track</title>
     <link href="https://anthonydillon.com/red-bull-tech-to-track/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/red-bull-tech-to-track/</id>
     <content type="html">&lt;p&gt;It was a pleasure to attend the Red Bull: Tech to Track event in Milton Keynes. This event showcased some of the remarkable engineering which is undertaken in Milton Keynes Red Bull factories. The team is constructed of ~1400 people making F1 the largest team sport in the world. The level of attention to detail in a cutting edge field is inspiring to witness.&lt;/p&gt;
 &lt;p&gt;As an Engineering Director, I am often looking for inspiration on process improvements which would benefit the Engineering teams at Canonical. I wanted to share some thoughts I had from the interesting talks given at the event.&lt;/p&gt;
@@ -206,7 +206,7 @@
   <entry>
     <title>Refocusing on 1:1s</title>
     <link href="https://anthonydillon.com/refocusing-on-1-1/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/refocusing-on-1-1/</id>
     <content type="html">&lt;p&gt;I have been grappling with the desire to improve my 1:1 meetings recently. As a manager, I want 1:1 meetings to focus on the needs of my reports and not be a status or progress report of their current work. But I don&#39;t want to burden anyone with preparing an agenda and no-agenda meeting can cause anxiety. So here are some areas I will try and touch on each week.&lt;/p&gt;
 &lt;ol&gt;
@@ -223,7 +223,7 @@
   <entry>
     <title>Surprising CSS selectors you can use today</title>
     <link href="https://anthonydillon.com/surprising-css-selectors-you-can-use-today/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/surprising-css-selectors-you-can-use-today/</id>
     <content type="html">&lt;p&gt;As of date of writing which was 2016.&lt;/p&gt;
 &lt;p&gt;While working on the Juju GUI project, I was reviewing a pull request when I spotted there were no prefixes on box-sizing. I thought I should check if they needed it before asking the requester to add them. In doing so I was surprised to find that there are a lot more CSS features with global support than I originally thought. So I trawled through the chasms of Can I use and have come out with some gems to share.&lt;/p&gt;
@@ -377,7 +377,7 @@ li:nth-child(n2) {
   <entry>
     <title>Tips and tricks</title>
     <link href="https://anthonydillon.com/tips-and-tricks/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/tips-and-tricks/</id>
     <content type="html">&lt;p&gt;So I think we all have handy tips and tricks we have picked up over the years so I thought I would write them down and show you. I fully expect no one to learn something but you never know. 🤷‍♂️&lt;/p&gt;
 &lt;hr /&gt;
@@ -419,9 +419,54 @@ li:nth-child(n2) {
   </entry>
   
   <entry>
+    <title>What a solid agentic engineer looks like today</title>
+    <link href="https://anthonydillon.com/what-a-solid-agentic-engineer-looks-like-today/"/>
+    <updated>2026-12-17T13:39:20Z</updated>
+    <id>https://anthonydillon.com/what-a-solid-agentic-engineer-looks-like-today/</id>
+    <content type="html">&lt;p&gt;A lot of teams are having &amp;quot;10x engineer&amp;quot; conversation right now, and most of it is guessing. Someone ships a lot of pull requests and gets the label. Someone else name-drops the newest model in standup and gets it too. Almost none of that guessing is based on actually watching how people work. As we are all different and work in micro solos.&lt;/p&gt;
+&lt;p&gt;I ran a set of structured interviews sessions with a broad group of practicing software engineers within my department. I asked them all the same questions, covering what they understand about how these models actually work, how they use AI day to day, how they catch it when AI is wrong, and what they&#39;ve done with any of it beyond their own desk. Not a survey. Not self-reported scores. Actual conversations, with people asked to produce real examples, not philosophy.&lt;/p&gt;
+&lt;p&gt;A clear shape fell out of it. It this wasn&#39;t what you would expect.&lt;/p&gt;
+&lt;h2&gt;The myth&lt;/h2&gt;
+&lt;p&gt;It&#39;s not usage volume. Several of the most capable people in the group described themselves as cautious, deliberately slow to delegate, still typing plenty of code by hand. It&#39;s not model choice either. The same handful of tools showed up everywhere, frontier and cheap alike, and nobody&#39;s answers got better because of which logo they used. The people who talked the most about how well their AI setup worked were, almost without exception, the ones who couldn&#39;t then produce a specific moment where it had gone wrong and they&#39;d caught it.&lt;/p&gt;
+&lt;p&gt;What actually separated the standouts wasn&#39;t a tool or a habit of using AI more. It was a small set of thinking patterns, repeated across completely unrelated projects and completely unrelated people. It&#39;s like a muscle which you have to exercise to realise new potential.&lt;/p&gt;
+&lt;h2&gt;They know exactly why AI fails not just that it does&lt;/h2&gt;
+&lt;p&gt;Nearly everyone in the group could describe an AI mistake. The gap was in what came next. The weaker answer stopped at a label: &amp;quot;it hallucinated,&amp;quot; &amp;quot;it got confused.&amp;quot; The stronger answer explained the mechanism.&lt;/p&gt;
+&lt;p&gt;One detail, in particular, is worth stealing: ask a frontier model for a random number between 1 and 10, and it will reliably say 7. Ask it enough times and the pattern holds. That&#39;s not a fluke, it&#39;s the training distribution leaking through. Humans asked the same question also cluster around 7, the statistical mean of a normal distribution, and the model learned the same bias. The engineer who brought this up wasn&#39;t showing off a party trick. He was making a real point: models default toward the &lt;em&gt;most conventional&lt;/em&gt; answer, even when the conventional answer is wrong for your specific codebase, your specific constraints, your specific team&#39;s past decisions. Fluent, plausible, and quietly average is the model&#39;s resting state unless you actively steer it elsewhere.&lt;/p&gt;
+&lt;p&gt;Once you actually believe that, your whole posture toward AI output changes. You stop treating a clean, working-looking answer as evidence of correctness, because clean and working is exactly what a &amp;quot;drifting toward the mean&amp;quot; system produces by default.&lt;/p&gt;
+&lt;h2&gt;Their skepticism is a gradient, not a switch&lt;/h2&gt;
+&lt;p&gt;The weakest pattern in the whole group was treating every AI suggestion identically. WIth either blanket trust or blanket paranoia. The strongest pattern was explicit, spoken-out-loud risk-tiering: a CSS tweak gets a glance; a change to live infrastructure, an authentication path, or anything touching real user data gets watched every single time, no exceptions, regardless of how many times it&#39;s gone fine before.&lt;/p&gt;
+&lt;p&gt;One engineer put it almost as a line from a risk-management textbook: decide the blast radius before you decide how much verification the task gets. Not after something breaks. Before you even start.&lt;/p&gt;
+&lt;h2&gt;They demand evidence over confidence&lt;/h2&gt;
+&lt;p&gt;The sharpest version of this showed up when an AI agent analysed roughly a hundred past deployment failures and confidently attributed most of them to one specific cause, recommending a significant rebuild of the whole workflow to fix it. The engineer in question had one rule baked into their setup: every claim the AI makes has to come with evidence attached. When he went and checked that evidence against the actual system state, the AI&#39;s theory fell apart and only a single piece of the puzzle was actually behaving the way the model assumed, and the real fix was far smaller and far less risky than &amp;quot;rebuild the workflow.&amp;quot;&lt;/p&gt;
+&lt;p&gt;That&#39;s the tell of someone operating at a high level: they don&#39;t ask AI to be right. They ask it to show its work, and then they go check the work against something that can&#39;t be talked into agreeing with anyone.&lt;/p&gt;
+&lt;p&gt;The best insight on this exact point: re-asking the same model to double-check its own output doesn&#39;t reliably catch the mistake it just made. If you want a real second opinion, you need an actual second opinion. That is a different model, a different person, a primary source, a reproduction. Asking the thing that was wrong whether it&#39;s sure is not a verification step. It&#39;s theater.&lt;/p&gt;
+&lt;h2&gt;They catch the solution that works today but not next week&lt;/h2&gt;
+&lt;p&gt;This is where the gap between &amp;quot;it runs&amp;quot; and &amp;quot;it&#39;s right&amp;quot; becomes obvious, and it&#39;s where the strongest engineers in the group spent most of their energy.&lt;/p&gt;
+&lt;p&gt;One pattern, told three completely different ways by three completely different people: a pull request that was expected to be a few hundred lines ballooned to several thousand, because the AI kept defaulting to patching around an existing flaw instead of questioning whether the flaw itself was the actual problem. In one version, the fix was to scrap the branch entirely and rebuild it in under half the size. In another, the giveaway was a self-imposed trigger which once a review tool&#39;s open-comment count crossed a certain threshold, that was the signal to stop iterating and start over, because iterating on a flawed foundation was never going to converge.&lt;/p&gt;
+&lt;p&gt;The same instinct showed up at a smaller scale, often: an engineer asking AI to fix a race condition and getting back an elaborate retry-with-backoff mechanism, when the actual fix was a five-line verification check. An engineer told that the clean path forward required abandoning a well-maintained shared component in favor of a one-off custom replacement and recognizing that the &amp;quot;clean&amp;quot; architecture was actually a much worse long-term bet than the slightly messier path that kept the shared component alive.&lt;/p&gt;
+&lt;p&gt;None of these are bugs in the traditional sense. The code ran. The tests probably passed. The only thing that caught them was someone who understood the system well enough to ask &amp;quot;yes, but is this the shape we actually want,&amp;quot; and who was willing to throw away working code to get a better shape.&lt;/p&gt;
+&lt;h2&gt;They turn corrections into infrastructure&lt;/h2&gt;
+&lt;p&gt;The least efficient version of this skill set is a person who catches the same AI mistake, by hand, forever. The most efficient version turns every correction into something the AI won&#39;t repeat and can&#39;t un-learn.&lt;/p&gt;
+&lt;p&gt;This showed up everywhere, in different ways: a shared rules file that every session loads first, so a style mistake corrected once never needs correcting again. A project-level config that captures &amp;quot;here&#39;s what&#39;s actually implemented so far, don&#39;t assume things that don&#39;t exist yet&amp;quot; after watching an agent repeatedly flag non-issues. A habit of writing exact database fields, exact versions, exact documentation links into every prompt, after getting burned by vague ones often enough that it became automatic instead of effortful.&lt;/p&gt;
+&lt;p&gt;The common thread: these people stopped thinking of a prompt as a message and started thinking of it as a piece of infrastructure. Write it once, and stop redoing the same work twice.&lt;/p&gt;
+&lt;h2&gt;People use their stuff when they&#39;re not in the room&lt;/h2&gt;
+&lt;p&gt;Here&#39;s the finding that should actually change how you think about this. Across every single person interviewed, the difference between someone clearly strong and someone who was operating a level above wasn&#39;t a difference in skill. It was two much smaller, much more learnable things.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Maintain real example over philosophy&lt;/strong&gt;: An accurate description of a general approach to risk or validation or prompting, immediately followed by &amp;quot;I can&#39;t think of a specific time,&amp;quot; when asked for one. A philosophy is table stakes. Anyone can describe good judgment. What&#39;s actually rare is being able to point to the Tuesday it mattered. Even more valuable is the moment of learning when something when wrong.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Leave something behind&lt;/strong&gt;: Mentioning a useful trick in a chat message is not the same as leaving a file that someone else now opens without you. The single clearest signal of a solid agentic engineer in the entire round wasn&#39;t the most technically impressive project in the batch but it was a recurring, team-adopted ritual, with a visible feedback loop between what the team learned and what the shared tooling then did differently, that a manager flagged &lt;em&gt;unprompted&lt;/em&gt; as something worth scaling to the rest of the org. Not &amp;quot;I told people about this.&amp;quot; People now do this because of that one engineer, and that engineer doesn&#39;t have to be in the room for it to keep happening.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;That&#39;s the actual definition worth adopting. A solid agentic engineer isn&#39;t the person who gets the most out of AI. It&#39;s the person who makes everyone around them better at getting more out of it too.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
     <title>Why values-aligned work changes everything</title>
     <link href="https://anthonydillon.com/why-values-aligned-work-changes-everything/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/why-values-aligned-work-changes-everything/</id>
     <content type="html">&lt;p&gt;There&#39;s a question I ask in almost every engineering interview, usually treated as a
 formality: &lt;em&gt;&amp;quot;Why are you looking for a new opportunity?&amp;quot;&lt;/em&gt;&lt;/p&gt;
@@ -515,7 +560,7 @@ best work will come from.&lt;/p&gt;
   <entry>
     <title>Writing specification documents</title>
     <link href="https://anthonydillon.com/writing-specification-documents/"/>
-    <updated>2026-12-03T12:06:34Z</updated>
+    <updated>2026-12-17T13:39:20Z</updated>
     <id>https://anthonydillon.com/writing-specification-documents/</id>
     <content type="html">&lt;p&gt;The practise of software design, even the addition of a small to medium size feature to a web interface should start with deep and calculated thinking. This thinking needs dedicated time.&lt;/p&gt;
 &lt;h2&gt;Defining a summary&lt;/h2&gt;

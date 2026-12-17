@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What a solid agentic engineer looks like today</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+<link rel="shortcut icon" href="/img/favicon.png">
+
+  </head>
+  <body>
+    <div class="layout">
+      <header id="navigation" class="p-navigation l-navbar">
+  <div>
+    <div class="p-navigation__top">
+      <a class="p-navigation__logo" href="/" aria-label="Go to homepage">
+        <img class="p-navigation__image" src="/img/logo.jpg" alt="Anthony Dillon" />
+      </a>
+      <button class="p-navigation__toggle" type="button" aria-expanded="false" aria-controls="navigation-menu">Menu</button>
+    </div>
+  </div>
+
+  <nav id="navigation-menu" class="p-navigation__nav" aria-label="Categories navigation">
+    <ul class="p-navigation__items">
+      <li>
+        <a class="p-navigation__link" href="/about/" >
+          <svg class="p-navigation__icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21c1.2-4 4-6 7.5-6s6.3 2 7.5 6"></path></svg>
+          About
+        </a>
+      </li>
+      <li>
+        <a class="p-navigation__link" href="/my-work/" >
+          <svg class="p-navigation__icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"></rect><path d="M9 20.5h6"></path></svg>
+          My work
+        </a>
+      </li>
+      <li>
+        <a class="p-navigation__link" href="/engineering/" >
+          <svg class="p-navigation__icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8.5 8.5 5 12l3.5 3.5"></path><path d="M15.5 8.5 19 12l-3.5 3.5"></path><path d="M13 6l-2 12"></path></svg>
+          Engineering
+        </a>
+      </li>
+      <li>
+        <a class="p-navigation__link" href="/management/" >
+          <svg class="p-navigation__icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"></circle><path d="M3 19c.9-3.1 3.1-4.6 6-4.6s5.1 1.5 6 4.6"></path><path d="M16 6.2a3.2 3.2 0 0 1 0 5.9"></path><path d="M18.2 14.9c1.4.8 2.3 2.1 2.8 4.1"></path></svg>
+          Management
+        </a>
+      </li>
+      <li>
+        <a class="p-navigation__link" href="/cooking/" >
+          <svg class="p-navigation__icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 14h16a8 8 0 0 1-16 0Z"></path><path d="M3 19.5h18"></path><path d="M12 5v3"></path></svg>
+          Cooking
+        </a>
+      </li>
+      <li>
+        <a class="p-navigation__link" href="/ideas/" >
+          <svg class="p-navigation__icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M9 17.5h6"></path><path d="M10 21h4"></path><path d="M12 3a6 6 0 0 1 3.6 10.8c-.5.4-.8 1-.8 1.7H9.2c0-.7-.3-1.3-.8-1.7A6 6 0 0 1 12 3Z"></path></svg>
+          Ideas
+        </a>
+      </li>
+    </ul>
+
+    <a class="p-navigation__social" href="https://twitter.com/anthonydillon">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 5.9c-.8.4-1.6.6-2.5.7a4 4 0 0 0 1.8-2.2c-.9.5-1.8.9-2.8 1a4 4 0 0 0-6.9 3.6A11.3 11.3 0 0 1 3.4 4.7a4 4 0 0 0 1.2 5.4c-.7 0-1.4-.2-2-.5a4 4 0 0 0 3.2 4 4 4 0 0 1-1.8.1 4 4 0 0 0 3.7 2.8A11.3 11.3 0 0 1 2 18.8a15.9 15.9 0 0 0 8.6 2.5c10.4 0 16-8.7 15.6-16.5.7-.5 1.3-1.1 1.8-1.9Z"></path></svg>
+      @anthonydillon
+    </a>
+  </nav>
+  <script>
+    var toggle = document.querySelector('.p-navigation__toggle');
+    var navigation = document.querySelector('.p-navigation');
+
+    toggle.addEventListener('click', function() {
+      var isOpen = navigation.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', isOpen);
+      toggle.textContent = isOpen ? 'Close' : 'Menu';
+    });
+  </script>
+</header>
+
+      <main class="l-main">
+        <article class="l-content l-content--narrow p-article">
+          <nav class="p-breadcrumb" aria-label="Breadcrumbs">
+            <a class="p-breadcrumb__link" href="/">Home</a>
+            <span class="p-breadcrumb__separator" aria-hidden="true">/</span>
+            <span class="p-breadcrumb__current" aria-current="page">What a solid agentic engineer looks like today</span>
+          </nav>
+          <h1>What a solid agentic engineer looks like today</h1>
+          <div class="p-article__tags">
+            
+            
+            <a class="p-tag p-tag--highlight" href="/engineering/">engineering</a>
+            
+            
+            
+            
+          </div>
+          <div class="p-article__body"><p>A lot of teams are having &quot;10x engineer&quot; conversation right now, and most of it is guessing. Someone ships a lot of pull requests and gets the label. Someone else name-drops the newest model in standup and gets it too. Almost none of that guessing is based on actually watching how people work. As we are all different and work in micro solos.</p>
+<p>I ran a set of structured interviews sessions with a broad group of practicing software engineers within my department. I asked them all the same questions, covering what they understand about how these models actually work, how they use AI day to day, how they catch it when AI is wrong, and what they've done with any of it beyond their own desk. Not a survey. Not self-reported scores. Actual conversations, with people asked to produce real examples, not philosophy.</p>
+<p>A clear shape fell out of it. It this wasn't what you would expect.</p>
+<h2>The myth</h2>
+<p>It's not usage volume. Several of the most capable people in the group described themselves as cautious, deliberately slow to delegate, still typing plenty of code by hand. It's not model choice either. The same handful of tools showed up everywhere, frontier and cheap alike, and nobody's answers got better because of which logo they used. The people who talked the most about how well their AI setup worked were, almost without exception, the ones who couldn't then produce a specific moment where it had gone wrong and they'd caught it.</p>
+<p>What actually separated the standouts wasn't a tool or a habit of using AI more. It was a small set of thinking patterns, repeated across completely unrelated projects and completely unrelated people. It's like a muscle which you have to exercise to realise new potential.</p>
+<h2>They know exactly why AI fails not just that it does</h2>
+<p>Nearly everyone in the group could describe an AI mistake. The gap was in what came next. The weaker answer stopped at a label: &quot;it hallucinated,&quot; &quot;it got confused.&quot; The stronger answer explained the mechanism.</p>
+<p>One detail, in particular, is worth stealing: ask a frontier model for a random number between 1 and 10, and it will reliably say 7. Ask it enough times and the pattern holds. That's not a fluke, it's the training distribution leaking through. Humans asked the same question also cluster around 7, the statistical mean of a normal distribution, and the model learned the same bias. The engineer who brought this up wasn't showing off a party trick. He was making a real point: models default toward the <em>most conventional</em> answer, even when the conventional answer is wrong for your specific codebase, your specific constraints, your specific team's past decisions. Fluent, plausible, and quietly average is the model's resting state unless you actively steer it elsewhere.</p>
+<p>Once you actually believe that, your whole posture toward AI output changes. You stop treating a clean, working-looking answer as evidence of correctness, because clean and working is exactly what a &quot;drifting toward the mean&quot; system produces by default.</p>
+<h2>Their skepticism is a gradient, not a switch</h2>
+<p>The weakest pattern in the whole group was treating every AI suggestion identically. WIth either blanket trust or blanket paranoia. The strongest pattern was explicit, spoken-out-loud risk-tiering: a CSS tweak gets a glance; a change to live infrastructure, an authentication path, or anything touching real user data gets watched every single time, no exceptions, regardless of how many times it's gone fine before.</p>
+<p>One engineer put it almost as a line from a risk-management textbook: decide the blast radius before you decide how much verification the task gets. Not after something breaks. Before you even start.</p>
+<h2>They demand evidence over confidence</h2>
+<p>The sharpest version of this showed up when an AI agent analysed roughly a hundred past deployment failures and confidently attributed most of them to one specific cause, recommending a significant rebuild of the whole workflow to fix it. The engineer in question had one rule baked into their setup: every claim the AI makes has to come with evidence attached. When he went and checked that evidence against the actual system state, the AI's theory fell apart and only a single piece of the puzzle was actually behaving the way the model assumed, and the real fix was far smaller and far less risky than &quot;rebuild the workflow.&quot;</p>
+<p>That's the tell of someone operating at a high level: they don't ask AI to be right. They ask it to show its work, and then they go check the work against something that can't be talked into agreeing with anyone.</p>
+<p>The best insight on this exact point: re-asking the same model to double-check its own output doesn't reliably catch the mistake it just made. If you want a real second opinion, you need an actual second opinion. That is a different model, a different person, a primary source, a reproduction. Asking the thing that was wrong whether it's sure is not a verification step. It's theater.</p>
+<h2>They catch the solution that works today but not next week</h2>
+<p>This is where the gap between &quot;it runs&quot; and &quot;it's right&quot; becomes obvious, and it's where the strongest engineers in the group spent most of their energy.</p>
+<p>One pattern, told three completely different ways by three completely different people: a pull request that was expected to be a few hundred lines ballooned to several thousand, because the AI kept defaulting to patching around an existing flaw instead of questioning whether the flaw itself was the actual problem. In one version, the fix was to scrap the branch entirely and rebuild it in under half the size. In another, the giveaway was a self-imposed trigger which once a review tool's open-comment count crossed a certain threshold, that was the signal to stop iterating and start over, because iterating on a flawed foundation was never going to converge.</p>
+<p>The same instinct showed up at a smaller scale, often: an engineer asking AI to fix a race condition and getting back an elaborate retry-with-backoff mechanism, when the actual fix was a five-line verification check. An engineer told that the clean path forward required abandoning a well-maintained shared component in favor of a one-off custom replacement and recognizing that the &quot;clean&quot; architecture was actually a much worse long-term bet than the slightly messier path that kept the shared component alive.</p>
+<p>None of these are bugs in the traditional sense. The code ran. The tests probably passed. The only thing that caught them was someone who understood the system well enough to ask &quot;yes, but is this the shape we actually want,&quot; and who was willing to throw away working code to get a better shape.</p>
+<h2>They turn corrections into infrastructure</h2>
+<p>The least efficient version of this skill set is a person who catches the same AI mistake, by hand, forever. The most efficient version turns every correction into something the AI won't repeat and can't un-learn.</p>
+<p>This showed up everywhere, in different ways: a shared rules file that every session loads first, so a style mistake corrected once never needs correcting again. A project-level config that captures &quot;here's what's actually implemented so far, don't assume things that don't exist yet&quot; after watching an agent repeatedly flag non-issues. A habit of writing exact database fields, exact versions, exact documentation links into every prompt, after getting burned by vague ones often enough that it became automatic instead of effortful.</p>
+<p>The common thread: these people stopped thinking of a prompt as a message and started thinking of it as a piece of infrastructure. Write it once, and stop redoing the same work twice.</p>
+<h2>People use their stuff when they're not in the room</h2>
+<p>Here's the finding that should actually change how you think about this. Across every single person interviewed, the difference between someone clearly strong and someone who was operating a level above wasn't a difference in skill. It was two much smaller, much more learnable things.</p>
+<ol>
+<li>
+<p><strong>Maintain real example over philosophy</strong>: An accurate description of a general approach to risk or validation or prompting, immediately followed by &quot;I can't think of a specific time,&quot; when asked for one. A philosophy is table stakes. Anyone can describe good judgment. What's actually rare is being able to point to the Tuesday it mattered. Even more valuable is the moment of learning when something when wrong.</p>
+</li>
+<li>
+<p><strong>Leave something behind</strong>: Mentioning a useful trick in a chat message is not the same as leaving a file that someone else now opens without you. The single clearest signal of a solid agentic engineer in the entire round wasn't the most technically impressive project in the batch but it was a recurring, team-adopted ritual, with a visible feedback loop between what the team learned and what the shared tooling then did differently, that a manager flagged <em>unprompted</em> as something worth scaling to the rest of the org. Not &quot;I told people about this.&quot; People now do this because of that one engineer, and that engineer doesn't have to be in the room for it to keep happening.</p>
+</li>
+</ol>
+<p>That's the actual definition worth adopting. A solid agentic engineer isn't the person who gets the most out of AI. It's the person who makes everyone around them better at getting more out of it too.</p>
+</div>
+        </article>
+      </main>
+    </div>
+  </body>
+</html>
