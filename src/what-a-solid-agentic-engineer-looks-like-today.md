@@ -6,11 +6,11 @@ title: What a solid agentic engineer looks like today
 layout: article.html
 ---
 
-A lot of teams are having "10x engineer" conversation right now, and most of it is guessing. Someone ships a lot of pull requests and gets the label. Someone else name-drops the newest model in standup and gets it too. Almost none of that guessing is based on actually watching how people work. As we are all different and work in micro solos.
+A lot of teams are having a "10x engineer" conversation right now, and most of it is guessing. Someone ships a lot of pull requests and gets the label. Someone else name-drops the newest model in standup and gets it too. Almost none of that guessing is based on actually watching how people work. As we are all different and work in micro solos.
 
-I ran a set of structured interviews sessions with a broad group of practicing software engineers within my department. I asked them all the same questions, covering what they understand about how these models actually work, how they use AI day to day, how they catch it when AI is wrong, and what they've done with any of it beyond their own desk. Not a survey. Not self-reported scores. Actual conversations, with people asked to produce real examples, not philosophy.
+I ran a set of structured interview sessions with a broad group of practicing software engineers within my department. I asked them all the same questions, covering what they understand about how these models actually work, how they use AI day to day, how they catch it when AI is wrong, and what they've done with any of it beyond their own desk. Not a survey. Not self-reported scores. Actual conversations, with people asked to produce real examples, not philosophy.
 
-A clear shape fell out of it. It this wasn't what you would expect.
+A clear shape fell out of it. And it wasn't what you would expect.
 
 ## The myth
 
@@ -28,7 +28,7 @@ Once you actually believe that, your whole posture toward AI output changes. You
 
 ## Their skepticism is a gradient, not a switch
 
-The weakest pattern in the whole group was treating every AI suggestion identically. WIth either blanket trust or blanket paranoia. The strongest pattern was explicit, spoken-out-loud risk-tiering: a CSS tweak gets a glance; a change to live infrastructure, an authentication path, or anything touching real user data gets watched every single time, no exceptions, regardless of how many times it's gone fine before.
+The weakest pattern in the whole group was treating every AI suggestion identically. With either blanket trust or blanket paranoia. The strongest pattern was explicit, spoken-out-loud risk-tiering: a CSS tweak gets a glance; a change to live infrastructure, an authentication path, or anything touching real user data gets watched every single time, no exceptions, regardless of how many times it's gone fine before.
 
 One engineer put it almost as a line from a risk-management textbook: decide the blast radius before you decide how much verification the task gets. Not after something breaks. Before you even start.
 
@@ -62,7 +62,7 @@ The common thread: these people stopped thinking of a prompt as a message and st
 
 Here's the finding that should actually change how you think about this. Across every single person interviewed, the difference between someone clearly strong and someone who was operating a level above wasn't a difference in skill. It was two much smaller, much more learnable things.
 
-1. **Maintain real example over philosophy**: An accurate description of a general approach to risk or validation or prompting, immediately followed by "I can't think of a specific time," when asked for one. A philosophy is table stakes. Anyone can describe good judgment. What's actually rare is being able to point to the Tuesday it mattered. Even more valuable is the moment of learning when something when wrong.
+1. **Maintain real example over philosophy**: An accurate description of a general approach to risk or validation or prompting, immediately followed by "I can't think of a specific time," when asked for one. A philosophy is table stakes. Anyone can describe good judgment. What's actually rare is being able to point to the Tuesday it mattered. Even more valuable is the moment of learning when something went wrong.
 
 2. **Leave something behind**: Mentioning a useful trick in a chat message is not the same as leaving a file that someone else now opens without you. The single clearest signal of a solid agentic engineer in the entire round wasn't the most technically impressive project in the batch but it was a recurring, team-adopted ritual, with a visible feedback loop between what the team learned and what the shared tooling then did differently, that a manager flagged _unprompted_ as something worth scaling to the rest of the org. Not "I told people about this." People now do this because of that one engineer, and that engineer doesn't have to be in the room for it to keep happening.
 
