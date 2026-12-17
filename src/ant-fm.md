@@ -1,4 +1,5 @@
 ---
+date: 2022-01-04
 tags:
   - ideas
   - post

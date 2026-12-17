@@ -1,4 +1,5 @@
 ---
+date: 2025-09-22
 tags:
   - management
   - post
