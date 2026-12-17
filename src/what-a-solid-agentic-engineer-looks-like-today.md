@@ -5,6 +5,7 @@ tags:
   - post
 title: What a solid agentic engineer looks like today
 layout: article.html
+image: /img/agentic-engineer.png
 ---
 
 A lot of teams are having a "10x engineer" conversation right now, and most of it is guessing. Someone ships a lot of pull requests and gets the label. Someone else name-drops the newest model in standup and gets it too. Almost none of that guessing is based on actually watching how people work. As we are all different and work in micro solos.

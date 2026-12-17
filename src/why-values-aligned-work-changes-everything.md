@@ -5,6 +5,7 @@ tags:
   - post
 title: Why values-aligned work changes everything
 layout: article.html
+image: /img/work-values.png
 ---
 
 There's a question I ask in almost every engineering interview, usually treated as a

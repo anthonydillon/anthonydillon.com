@@ -5,6 +5,7 @@ tags:
   - post
 title: AI engineering and the art of intellectual iteration
 layout: article.html
+image: /img/ai-engineering-iteration.png
 ---
 
 I have seen a fundamental issue with the use of specifications and AI, particularly in how we use them in software engineering.

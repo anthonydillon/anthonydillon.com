@@ -5,6 +5,7 @@ tags:
   - post
 title: Red Bull - Tech to track
 layout: article.html
+image: /img/tech-to-track.jpg
 ---
 
 It was a pleasure to attend the Red Bull: Tech to Track event in Milton Keynes. This event showcased some of the remarkable engineering which is undertaken in Milton Keynes Red Bull factories. The team is constructed of ~1400 people making F1 the largest team sport in the world. The level of attention to detail in a cutting edge field is inspiring to witness.
